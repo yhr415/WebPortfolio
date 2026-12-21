@@ -4,6 +4,22 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* 부크크 명조 (CDN 웹폰트, font-serif 클래스로 사용) */
+@font-face {
+  font-family: "BookkMyungjo";
+  src: url("https://cdn.jsdelivr.net/gh/fontbee/font@main/Rixfont/BookkMyungjo-Lt.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "BookkMyungjo";
+  src: url("https://cdn.jsdelivr.net/gh/fontbee/font@main/Rixfont/BookkMyungjo-Bd.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* portfolio color pallete : BLUE LAGOON */
 @theme {
   --color-navy: #03080F;
@@ -17,7 +33,7 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-pretendard), -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
-  --font-serif: var(--font-bookk-myungjo), "Noto Serif KR", serif;
+  --font-serif: "BookkMyungjo", "Noto Serif KR", serif;
   --font-mono: var(--font-geist-mono);
   --font-heading: var(--font-sans);
   --color-sidebar-ring: var(--sidebar-ring);
