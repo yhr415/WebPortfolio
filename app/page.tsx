@@ -1,6 +1,8 @@
 import Image from "next/image";
 import { Header } from "@/components/Header";
 import { Reveal } from "@/components/Reveal";
+import moonImage from "@/public/images/moon-transparent.png";
+import portfolioImage from "@/public/images/portfolio-transparent.png";
 
 // 스크롤 한 번에 한 화면씩 넘어가는 섹션들 (순서대로 표시됨)
 const sections = [
@@ -25,7 +27,7 @@ export default function Home() {
         {/* 달 */}
         <div className="absolute left-1/2 top-[25%] w-[60vw] aspect-[1366/768] -translate-x-1/2">
           <Image
-            src="/images/moon-transparent.png"
+            src={moonImage}
             alt=""
             fill
             preload
@@ -38,7 +40,7 @@ export default function Home() {
         {/* Portfolio 글자 */}
         <div className="absolute left-1/2 top-[-15%] w-[40vw] aspect-[1366/768] -translate-x-1/2">
           <Image
-            src="/images/portfolio-transparent.png"
+            src={portfolioImage}
             alt=""
             fill
             preload

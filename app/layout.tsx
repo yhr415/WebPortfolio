@@ -10,17 +10,6 @@ const pretendard = localFont({
   display: "swap",
 });
 
-// 부크크 명조: 일부에만 쓰는 폰트 (font-serif 클래스로 사용)
-const bookkMyungjo = localFont({
-  src: [
-    { path: "./fonts/BookkMyungjo-Light.woff2", weight: "300", style: "normal" },
-    { path: "./fonts/BookkMyungjo-Bold.woff2", weight: "700", style: "normal" },
-  ],
-  variable: "--font-bookk-myungjo",
-  display: "swap",
-  preload: false, // 실제로 쓰는 글자가 화면에 있을 때만 내려받음
-});
-
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
@@ -35,7 +24,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="ko"
-      className={`${pretendard.variable} ${bookkMyungjo.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${pretendard.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
